@@ -11,3 +11,5 @@ help_popup:
       css/help-popup.css: {}
   js:
     js/help-popup.js: {}
+  dependencies:
+    - core/drupal
